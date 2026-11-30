@@ -11,3 +11,9 @@ To preview on a local machine, open index.html. To publish, merge this branch to
 **Important:** All product catalogue entries are illustrative; no verified supplier stock or completed sales are implied.
 
 Image credits: Pexels representative fabric photography (https://www.pexels.com/photo/stacks-of-colorful-fabric-displayed-on-store-shelves-18359549/; https://www.pexels.com/photo/colorful-fabric-swatches-on-wrinkled-paper-background-31209268/; https://www.pexels.com/photo/colorful-fabric-rolls-in-marketplace-display-37270747/); Unsplash representative lifestyle photography, where applicable. Verify final commercial licensing and replace with supplier-authorised images before scale.
+
+## Product imagery update (V4)
+
+Product-specific free-use Pexels editorial-style images are referenced for sarees, lehengas, salwar suits, skirts, women’s formalwear, men’s shirts, men’s blazers, polos, towels and bedsheets. Images are examples of product types, not supplier-approved inventory. Replace with actual manufacturer-authorised photos during onboarding. Photo sources (Pexels IDs): 35108767, 35212992, 38876954, 25184992, 5489756, 4428045, 11671275, 3613388, 10952730, 34955119, 31902663.
+
+Homepage features six product-specific image tiles. Apparel category filter is separated into Sarees and Lehengas. 31 illustrative product references.
